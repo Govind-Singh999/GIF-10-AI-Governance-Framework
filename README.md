@@ -1,4 +1,9 @@
-# Beyond Superintelligence | GIF-10
+# GIF-10 | Proposed AI Governance, Authority & Assurance Framework
+
+**GOVIND AI LABS — Govind Singh Kushwah**
+
+[Explore the public project directory](https://github.com/Govind-Singh999/AgentForge-AI/blob/main/PORTFOLIO.md)
+
 
 **The Govind Intelligence Framework — a proposed control architecture for autonomous AI, frontier systems and enterprise governance.**
 
@@ -58,3 +63,7 @@ The original directories are retained to preserve prior work. Standalone reposit
 ## Evidence and validation roadmap
 
 A bounded future study should document the threat model, independent authority enforcement, approval denial, revocation, replay resistance, budget exhaustion and audit integrity. Publish reproducible protocols, observed outcomes and limitations separately from conceptual claims. The reserved DOI, community review and proposed license have not been independently verified in this documentation update. No new experimental results, peer review or certification are claimed.
+
+## Related work
+
+Independent AI governance research proposal on authority separation and human control. Conceptual research, not a verified control system or peer-reviewed result. See the [GOVIND AI LABS portfolio](https://github.com/Govind-Singh999/AgentForge-AI/blob/main/PORTFOLIO.md) for related projects, reproducible examples and documented limitations.
