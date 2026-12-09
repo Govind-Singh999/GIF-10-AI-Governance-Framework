@@ -37,7 +37,7 @@ Feedback is welcome from AI safety researchers, security architects, enterprise 
 
 ## AI Portfolio Workspace
 
-Four AI engineering experiments hosted together temporarily. These are AI-assisted learning prototypes, not production systems or independently validated research. This workspace is not a definition or implementation of the GIF-10 framework or a compliance certification.
+Four AI engineering experiments retained here as a historical workspace. These are AI-assisted learning prototypes, not production systems or independently validated research. This workspace is not a definition or implementation of the GIF-10 framework or a compliance certification.
 
 | Project | Focus |
 | --- | --- |
@@ -48,4 +48,13 @@ Four AI engineering experiments hosted together temporarily. These are AI-assist
 
 Each project has a README, Python source, synthetic examples and unit tests. See each project for setup instructions, assumptions and limitations. No private or customer data is included.
 
-The projects are separate directories in this repository, pending creation of standalone repositories.
+The original directories are retained to preserve prior work. Standalone repositories are now available for ongoing development:
+
+- [AgentForge-AI](https://github.com/Govind-Singh999/AgentForge-AI)
+- [AI-Energy-Intelligence](https://github.com/Govind-Singh999/AI-Energy-Intelligence)
+- [Enterprise-RAG-Engine](https://github.com/Govind-Singh999/Enterprise-RAG-Engine)
+- [AI-Governance-Lab](https://github.com/Govind-Singh999/AI-Governance-Lab)
+
+## Evidence and validation roadmap
+
+A bounded future study should document the threat model, independent authority enforcement, approval denial, revocation, replay resistance, budget exhaustion and audit integrity. Publish reproducible protocols, observed outcomes and limitations separately from conceptual claims. The reserved DOI, community review and proposed license have not been independently verified in this documentation update. No new experimental results, peer review or certification are claimed.
